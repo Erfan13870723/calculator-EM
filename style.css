@@ -1,0 +1,123 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #eee;
+    margin: 0;
+    padding: 0;
+}
+
+.title {
+    font-family: system-ui;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+#calcBox {
+    width: 280px;
+    margin: 20px auto;
+    background: white;
+    padding: 10px;
+    border: 1px solid #bbb;
+}
+
+#screen {
+    height: 50px;
+    background: #dfe6ff;
+    text-align: left;
+    padding: 5px;
+    font-size: 22px;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+#btns {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 5px;
+}
+
+.b {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #aaa;
+    cursor: pointer;
+    border-radius: 100px;
+}
+
+.num{
+    background: #f2f2f2;
+}
+
+.op{
+    background: #ffd39b;
+}
+
+.eq{
+    background: #ffa500;
+}
+
+.small{
+    background: #e0e0e0;
+    font-size: 13px;
+}
+
+.clear{
+    background: #ffcccc;
+}
+.helpBox {
+    display: none;
+    background: #000000;
+    color: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+    position: relative; 
+    width: 100%;
+    z-index: 10;
+}
+
+.helpBox h3 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.helpBox ul {
+    padding-left: 20px;
+}
+
+
+#showHelpBtn,
+.helpBox button {
+    background: #ff9500;    
+    color: #fff;  
+    border: none;
+    border-radius: 20px; 
+    padding: 15px 25px;   
+    font-size: 18px;       
+    cursor: pointer;
+    box-shadow: 0 5px #333;   
+    transition: all 0.1s ease-in-out;
+}
+
+#showHelpBtn:active,
+.helpBox button:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px #333;
+}
+
+@media screen and (max-width: 400px) {
+    .calc {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .screen {
+        font-size: 32px;
+        padding: 20px;
+    }
+
+    button {
+        padding: 18px;
+        font-size: 22px;
+    }
+}

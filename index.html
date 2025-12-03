@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ماشین حساب | calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <title>ماشین حساب | عرفان محمدی</title>
+    <div id="calcBox">
+        <div id="screen">0</div>
+        <div id="btns">
+
+            <button class="b clear" onclick="clearAll()">C</button>
+            <button class="b clear" onclick="backspace()">⌫</button>
+
+            <button class="b small" onclick="doPow()">x^y</button>
+            <button class="b small" onclick="doSqrt()">√</button>
+            <button class="b small" onclick="doSin()">sin</button>
+            <button class="b small" onclick="doCos()">cos</button>
+            <button class="b small" onclick="doTan()">tan</button>
+            <button class="b small" onclick="doLog()">log</button>
+
+
+            <button class="b num" onclick="addNum('7')">7</button>
+            <button class="b num" onclick="addNum('8')">8</button>
+            <button class="b num" onclick="addNum('9')">9</button>
+            <button class="b op" onclick="addOp('/')">÷</button>
+
+            <button class="b num" onclick="addNum('4')">4</button>
+            <button class="b num" onclick="addNum('5')">5</button>
+            <button class="b num" onclick="addNum('6')">6</button>
+            <button class="b op" onclick="addOp('*')">×</button>
+
+            <button class="b num" onclick="addNum('1')">1</button>
+            <button class="b num" onclick="addNum('2')">2</button>
+            <button class="b num" onclick="addNum('3')">3</button>
+            <button class="b op" onclick="addOp('-')">-</button>
+
+            <button class="b num" onclick="addNum('0')">0</button>
+            <button class="b num" onclick="addNum('.')">.</button>
+            <button class="b eq" onclick="doEqual()">=</button>
+            <button class="b op" onclick="addOp('+')">+</button>
+
+            <button class="b small" onclick="baseConv()">تبدیل مبنا</button>
+
+        </div>
+    </div>
+
+
+    <div class="calc">
+        <button class="function" id="showHelpBtn">راهنما</button>
+
+        <div id="helpBox" class="helpBox" dir="rtl">
+            <h3>راهنمای ماشین‌حساب</h3>
+            <ul>
+                <p>اعداد و عملگرها را با دکمه‌ها وارد کنید.</p>
+                <p>برای توان،ابتدا عدد پایه، سپس x^y و بعد عدد توان را وارد کنید و = بزنید.</p>
+                <p>C برای پاک کردن کامل، ⌫ برای حذف آخرین عددیا عملگر.</p>
+            </ul>
+            <button id="closeHelpBtn">بستن</button>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
